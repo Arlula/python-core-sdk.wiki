@@ -1,0 +1,57 @@
+# Description
+
+This page details the `OrderRequest` class. Instances of this class can be used along with the `ArchiveAPI.order()` method to order imagery from the Arlula API.
+
+# Members
+
+| Name | Type | Default Behaviour | Description |
+|----------|-------------|------|------|
+| `id` | `str` | required | The id of the imagery to order. This can be taken from a SearchResponse Object |
+| `eula` | `str` | required | A link to the eula of the imagery. By adding this to the order you are accepting to it's terms |
+| `seats` | `int` | required | The number of seats to order |
+| `webhooks` | `List[str]` | `[]` | Any webhooks to be notified when the imagery is available for download |
+| `emails` | `List[str]` | `[]` | Any emails to be notified when the imagery is available for download |
+
+# Methods
+
+## `add_webhook()`
+
+Adds a specified webhook to the list of webhooks to be notified when the order is complete.
+
+### Arguments
+
+| Name | Type | Default Behaviour | Description |
+|----------|-------------|------|------|
+| `webhook` | `str` | required | A webhook to be notified when the imagery is available for download |
+
+## `add_email()`
+
+Adds a specified email to the list of emails to be notified when the order is complete.
+
+### Arguments
+
+| Name | Type | Default Behaviour | Description |
+|----------|-------------|------|------|
+| `email` | `str` | required | A email to be notified when the imagery is available for download |
+
+## `set_webhooks()`
+
+Sets the list of webhooks to be notified when the order is complete.
+
+### Arguments
+
+| Name | Type | Default Behaviour | Description |
+|----------|-------------|------|------|
+| `webhooks` | `List[str]` | required | A list of webhooks to be notified when the imagery is available for download |
+
+## `set_emails()`
+
+Sets the list of emails to be notified when the order is complete.
+
+### Arguments
+
+| Name | Type | Default Behaviour | Description |
+|----------|-------------|------|------|
+| `emails` | `List[str]` | required | A list of emails to be notified when the imagery is available for download |
+
+# Examples
