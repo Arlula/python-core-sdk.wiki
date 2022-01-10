@@ -1,6 +1,6 @@
 # Description
 
-This page details the `SearchRequest` class. Instances of this class can be used along with the `ArchiveAPI.search()` method to search the Arlula API for imagery.
+This page details the `SearchRequest` class. Instances of this class can be used along with the `ArchiveAPI.search()` method to search the Arlula API for imagery. Every method of the `SearchRequest` class returns the `self` reference, allowing operations on it to be [chained](https://en.wikipedia.org/wiki/Builder_pattern).
 
 # Members
 
