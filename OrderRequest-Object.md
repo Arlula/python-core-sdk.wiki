@@ -1,6 +1,6 @@
 # Description
 
-This page details the `OrderRequest` class. Instances of this class can be used along with the `ArchiveAPI.order()` method to order imagery from the Arlula API.
+This page details the `OrderRequest` class. Instances of this class can be used along with the `ArchiveAPI.order()` method to order imagery from the Arlula API. Every method of the `OrderRequest` class returns the `self` reference, allowing operations on it to be [chained](https://en.wikipedia.org/wiki/Builder_pattern).
 
 # Members
 
