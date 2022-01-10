@@ -34,7 +34,7 @@ A method to set the latitude and longitude of the search (point of interest or P
 
 ### Return value 
 
-Returns the SearchRequest itself.
+Returns the `self` reference.
 
 ## `set_area_of_interest`
 
@@ -51,7 +51,7 @@ A method to set the north, south, east and west bounding box of the search (area
 
 ### Return value 
 
-Returns the SearchRequest itself.
+Returns the `self` reference.
 
 ## `set_supplier`
 
@@ -63,7 +63,7 @@ Returns the SearchRequest itself.
 
 ### Return value 
 
-Returns the SearchRequest itself.
+Returns the `self` reference.
 
 ## `set_maximum_resolution`
 
@@ -75,7 +75,7 @@ Returns the SearchRequest itself.
 
 ### Return value 
 
-Returns the SearchRequest itself.
+Returns the `self` reference.
 
 ## `set_start`
 
@@ -87,7 +87,7 @@ Returns the SearchRequest itself.
 
 ### Return value
 
-Returns the SearchRequest itself.
+Returns the `self` reference.
 
 ## `set_end`
 
@@ -99,7 +99,7 @@ Returns the SearchRequest itself.
 
 ### Return value 
 
-Returns the SearchRequest itself.
+Returns the `self` reference.
 
 ## `set_between_dates`
 
@@ -112,7 +112,7 @@ Returns the SearchRequest itself.
 
 ### Return value 
 
-Returns the SearchRequest itself.
+Returns the `self` reference.
 
 ## `set_maximum_off_nadir`
 
@@ -124,7 +124,7 @@ Returns the SearchRequest itself.
 
 ### Return value 
 
-Returns the SearchRequest itself.
+Returns the `self` reference.
 
 ## `set_maximum_cloud_cover`
 
@@ -136,7 +136,7 @@ Returns the SearchRequest itself.
 
 ### Return value 
 
-Returns the SearchRequest itself.
+Returns the `self` reference.
 
 # Examples
 
