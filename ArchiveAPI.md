@@ -12,11 +12,11 @@ Used to execute SearchRequest objects.
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| request | [SearchRequest](https://github.com/Arlula/python-core-sdk/wiki/SearchRequest-Object) | required | The search to execute |
+| `request` | [`SearchRequest`](https://github.com/Arlula/python-core-sdk/wiki/SearchRequest-Object) | required | The search to execute |
 
 ### Return Value
 
-Returns a `list` of [SearchResponse](https://github.com/Arlula/python-core-sdk/wiki/SearchResponse-Object) objects.
+Returns a `list` of [`SearchResponse`](https://github.com/Arlula/python-core-sdk/wiki/SearchResponse-Object) objects.
 
 ## `order`
 
@@ -26,7 +26,7 @@ Used to order specific scenes. Note: some scenes may require payment.
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| request | [OrderRequest](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object) | required | The order to execute |
+| request | [`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object) | required | The order to execute |
 
 ### Return Value
 
