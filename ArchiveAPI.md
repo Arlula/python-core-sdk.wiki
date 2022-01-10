@@ -26,7 +26,7 @@ Used to order specific scenes. Note: some scenes may require payment.
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| request | [`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object) | required | The order to execute |
+| `request` | [`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object) | required | The order to execute |
 
 ### Return Value
 
