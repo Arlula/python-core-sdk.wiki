@@ -24,6 +24,10 @@ Adds a specified webhook to the list of webhooks to be notified when the order i
 |----------|-------------|------|------|
 | `webhook` | `str` | required | A webhook to be notified when the imagery is available for download |
 
+### Return value 
+
+Returns the `self` reference.
+
 ## `add_email()`
 
 Adds a specified email to the list of emails to be notified when the order is complete.
@@ -33,6 +37,10 @@ Adds a specified email to the list of emails to be notified when the order is co
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
 | `email` | `str` | required | A email to be notified when the imagery is available for download |
+
+### Return value 
+
+Returns the `self` reference.
 
 ## `set_webhooks()`
 
@@ -44,6 +52,10 @@ Sets the list of webhooks to be notified when the order is complete.
 |----------|-------------|------|------|
 | `webhooks` | `List[str]` | required | A list of webhooks to be notified when the imagery is available for download |
 
+### Return value 
+
+Returns the `self` reference.
+
 ## `set_emails()`
 
 Sets the list of emails to be notified when the order is complete.
@@ -53,5 +65,9 @@ Sets the list of emails to be notified when the order is complete.
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
 | `emails` | `List[str]` | required | A list of emails to be notified when the imagery is available for download |
+
+### Return value 
+
+Returns the `self` reference.
 
 # Examples
