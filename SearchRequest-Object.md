@@ -6,18 +6,18 @@ This page details the `SearchRequest` class. Instances of this class can be used
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `start` | `date` | required | The inclusive start date to search imagery for |
+| `start` | `date` | required | The inclusive start date to search for imagery |
 | `res` | `number` | required | The maximum resolution to return imagery for, in metres |
-| `end` | `date` | 4 weeks after `start` | The inclusive end date to search imagery for |
+| `end` | `date` | 1 week either side of `start` | The inclusive end date to search for imagery |
 | `lat` | `number` | N/A | The latitude of a point of interest search |
 | `long` | `number` | N/A | The longitude of a point of interest search  |
 | `north` | `number` | N/A | The northmost latitude of an area of interest search |
 | `south` | `number` | N/A | The southmost latitude of an area of interest search |
 | `east` | `number` | N/A | The eastmost longitude of an area of interest search |
 | `west` | `number` | N/A | The westmost longitude of an area of interest search |
-| `supplier` | `str` | All suppliers | The supplier to return results for |
-| `off_nadir` | `number` | All off nadir angles | The maximum off nadir, in degrees, to return results with |
-| `cloud` | `number` | All cloud coverage percentages | The maximum cloud coverage percentage to return results with |
+| `supplier` | `str` | All suppliers | The supplier to search |
+| `off_nadir` | `number` | All off nadir angles | The maximum off nadir, in degrees, to search |
+| `cloud` | `number` | All cloud coverage percentages | The maximum cloud coverage percentage to search |
 
 # Methods
 
@@ -59,7 +59,7 @@ Returns the SearchRequest itself.
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `start` | `str` | required | The supplier to return results for |
+| `start` | `str` | required | The supplier to search |
 
 ### Return value 
 
@@ -71,7 +71,7 @@ Returns the SearchRequest itself.
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `res` | `number` | required | The maximum resolution to search for |
+| `res` | `number` | required | The maximum resolution to search |
 
 ### Return value 
 
@@ -83,7 +83,7 @@ Returns the SearchRequest itself.
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `start` | `date` | required | The inclusive start date to search imagery for |
+| `start` | `date` | required | The inclusive start date to search |
 
 ### Return value
 
@@ -93,7 +93,7 @@ Returns the SearchRequest itself.
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `end` | `date` | required | The inclusive end date to search imagery for |
+| `end` | `date` | required | The inclusive end date to search |
 
 ### Arguments
 
@@ -105,8 +105,8 @@ Returns the SearchRequest itself.
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `start` | `date` | required | The inclusive start date to search imagery for |
-| `end` | `date` | required | The inclusive end date to search imagery for |
+| `start` | `date` | required | The inclusive start date to search |
+| `end` | `date` | required | The inclusive end date to search|
 
 ### Arguments
 
@@ -120,7 +120,7 @@ Returns the SearchRequest itself.
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `off_nadir` | `number` | required | The maximum off nadir, in degrees, to return results with |
+| `off_nadir` | `number` | required | The maximum off nadir, in degrees |
 
 ### Return value 
 
@@ -132,7 +132,7 @@ Returns the SearchRequest itself.
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `cloud` | `number` | required | The maximum cloud coverage percentage to return results with |
+| `cloud` | `number` | required | The maximum cloud coverage percentage |
 
 ### Return value 
 
