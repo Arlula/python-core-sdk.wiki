@@ -14,7 +14,7 @@ This page details the `ArlulaAPI` class. Instances of this class can be used to 
 
 ## `archive()`
 
-`archive()` can be used to get the reference to the [`Archive API`](https://github.com/Arlula/python-core-sdk/wiki/Archive-API).
+`archive()` can be used to get the reference to the [`Archive API`](https://github.com/Arlula/python-core-sdk/wiki/ArchiveAPI).
 
 ### Arguments
 
@@ -22,11 +22,11 @@ N/A
 
 ### Return Value
 
-A reference to the [`Archive API`](https://github.com/Arlula/python-core-sdk/wiki/Archive-API).
+A reference to the [`Archive API`](https://github.com/Arlula/python-core-sdk/wiki/ArchiveAPI).
 
 ## `orders()`
 
-`orders()` can be used to get the reference to the [`Orders API`](https://github.com/Arlula/python-core-sdk/wiki/Orders-API).
+`orders()` can be used to get the reference to the [`Orders API`](https://github.com/Arlula/python-core-sdk/wiki/OrdersAPI).
 
 ### Arguments
 
@@ -34,7 +34,7 @@ N/A
 
 ### Return Value
 
-A reference to the [`Orders API`](https://github.com/Arlula/python-core-sdk/wiki/Orders-API).
+A reference to the [`Orders API`](https://github.com/Arlula/python-core-sdk/wiki/OrdersAPI).
 
 # Examples
 
