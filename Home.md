@@ -1,2 +1,1 @@
-Welcome to the python-core-sdk wiki!
-This wiki is still under construction.
+Welcome to the python-core-sdk wiki, use the sidebar to navigate to pages.
