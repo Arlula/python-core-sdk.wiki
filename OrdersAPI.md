@@ -14,7 +14,7 @@ N/A
 
 ### Return Value
 
-Returns a `list` of [`Order`](https://github.com/Arlula/python-core-sdk/wiki/Order-Object) objects.
+Returns a `list` of [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object) objects.
 
 ## `get`
 
@@ -28,7 +28,37 @@ Used to get a specific past order by id. This reveals more information than the 
 
 ### Return Value
 
-Returns a [`DetailedOrder`](https://github.com/Arlula/python-core-sdk/wiki/OrderResponse-Object) object
+Returns a [`DetailedOrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object) object
+
+## `get_resource_as_file()`
+
+Used to get a specified resource by id, and stream it to a file. 
+
+### Arguments
+
+| Name | Type | Default Behaviour | Description |
+|----------|-------------|------|------|
+| `id` | `str` | required | The id of the resource to get |
+| `filepath` | `str` | required | The file to stream the resource to |
+| `suppress` | `bool` | `False` | Determines whether or not to output information on the download progress of the file |
+
+### Return Value
+
+Returns a File reference to the downloaded resource. It will have it's stream reset to the start of the file and it will be opened for reading and writing.
+
+## `get_resource_as_memory()`
+
+Used to get a specified resource by id, and return it as an in memory buffer. Note: this is not recommended for large files. 
+
+### Arguments
+
+| Name | Type | Default Behaviour | Description |
+|----------|-------------|------|------|
+| `id` | `str` | required | The id of the resource to get |
+
+### Return Value
+
+Returns a byte array.
 
 # Examples
 
