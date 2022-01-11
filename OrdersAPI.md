@@ -62,7 +62,7 @@ Returns a byte array.
 
 # Examples
 
-All orders previously made can be retrieved by using the `list()` method.
+All orders previously made can be retrieved by using the `list()` method. Note: an [`ArlulaAPI`](https://github.com/Arlula/python-core-sdk/wiki/ArlulaAPI-Object) object and [`Session`](https://github.com/Arlula/python-core-sdk/wiki/Session-Object) will need to have been created.
 
 ```python
 arlula_session = arlulacore.Session("key, "secret")
