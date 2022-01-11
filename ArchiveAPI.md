@@ -34,7 +34,7 @@ Returns an [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderR
 
 # Examples
 
-A [`SearchRequest`](https://github.com/Arlula/python-core-sdk/wiki/SearchRequest-Object) can be executed as follows. Note a session will need to have been created.
+A [`SearchRequest`](https://github.com/Arlula/python-core-sdk/wiki/SearchRequest-Object) can be executed as follows. Note a [`Session`](https://github.com/Arlula/python-core-sdk/wiki/Session-Object) will need to have been created.
 
 ```python
 arlula_session = arlulacore.Session("key, "secret")
