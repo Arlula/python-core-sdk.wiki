@@ -16,7 +16,7 @@ N/A
 
 Returns a `list` of [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object) objects.
 
-## `get`
+## `get()`
 
 Used to get a specific past order by id. This reveals more information than the listing.
 
