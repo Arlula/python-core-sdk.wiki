@@ -1,6 +1,6 @@
 # Description
 
-This page details the `ArlulaAPI` class. Instances of this class can be used to create requests to the `ArchiveAPI` and `OrdersAPI`.
+This page details the `ArlulaAPI` class. Instances of this class can be used to create requests to the [`Archive API`](https://github.com/Arlula/python-core-sdk/wiki/ArchiveAPI) and [`Orders API`](https://github.com/Arlula/python-core-sdk/wiki/OrdersAPI).
 
 # Constructor
 
