@@ -1,6 +1,6 @@
 # Description
 
-This page details the `OrderResult` Object. It is returned when ordering a scene or listing all past orders.
+This page details the `OrderResult` Object. It is returned when ordering a scene or listing all past orders. It is a dataclass with no methods, only members.
 
 # Members
 
