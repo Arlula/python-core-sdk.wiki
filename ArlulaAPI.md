@@ -36,5 +36,3 @@ N/A
 
 A reference to the [`Orders API`](https://github.com/Arlula/python-core-sdk/wiki/OrdersAPI).
 
-# Examples
-
