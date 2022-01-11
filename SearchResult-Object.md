@@ -69,7 +69,7 @@ For more details on pricing, see [the Arlula API documentation](https://www.arlu
 | Name | Type | Description |
 |----------|-------------|------|
 | `base` | `float` | The base static price for the imagery, this is the portion the image will always cost |
-| `seats` | `List[Seat]` | A list of details for the amount the price changes by for additional seats |
+| `seats` | [`List[Seat]`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#seat-object) | A list of details for the amount the price changes by for additional seats |
 
 
 ## `Seat Object`
