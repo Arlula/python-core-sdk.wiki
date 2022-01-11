@@ -69,7 +69,7 @@ arlula_session = arlulacore.Session("key, "secret")
 
 api = arlulacore.ArlulaAPI(arlula_session)
 
-orders = api.orders()
+orders = api.ordersAPI()
 
 # List the details and status of all orders made
 order_list = orders.list_orders()
