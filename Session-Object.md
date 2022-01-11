@@ -33,5 +33,3 @@ N/A
 
 Potentially throws an `ArlulaSessionError` with the error from the API.
 
-# Examples
-
