@@ -36,7 +36,7 @@ A method to set the latitude and longitude of the search (point of interest or P
 
 Returns the `self` reference.
 
-## `set_area_of_interest`
+## `set_area_of_interest()`
 
 A method to set the north, south, east and west bounding box of the search (area of interest or AOI) to desired values.
 
@@ -53,7 +53,7 @@ A method to set the north, south, east and west bounding box of the search (area
 
 Returns the `self` reference.
 
-## `set_supplier`
+## `set_supplier()`
 
 ### Arguments
 
@@ -65,7 +65,7 @@ Returns the `self` reference.
 
 Returns the `self` reference.
 
-## `set_maximum_resolution`
+## `set_maximum_resolution()`
 
 ### Arguments
 
@@ -77,7 +77,7 @@ Returns the `self` reference.
 
 Returns the `self` reference.
 
-## `set_start`
+## `set_start()`
 
 ### Arguments
 
@@ -89,7 +89,7 @@ Returns the `self` reference.
 
 Returns the `self` reference.
 
-## `set_end`
+## `set_end()`
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
@@ -101,7 +101,7 @@ Returns the `self` reference.
 
 Returns the `self` reference.
 
-## `set_between_dates`
+## `set_between_dates()`
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
@@ -114,7 +114,7 @@ Returns the `self` reference.
 
 Returns the `self` reference.
 
-## `set_maximum_off_nadir`
+## `set_maximum_off_nadir()`
 
 ### Arguments
 
@@ -126,7 +126,7 @@ Returns the `self` reference.
 
 Returns the `self` reference.
 
-## `set_maximum_cloud_cover`
+## `set_maximum_cloud_cover()`
 
 ### Arguments
 
