@@ -4,7 +4,7 @@ The ArchiveAPI object allows for access to searching and ordering methods.
 
 # Methods
 
-## `search`
+## `search()`
 
 Used to execute [`SearchRequest`](https://github.com/Arlula/python-core-sdk/wiki/SearchRequest-Object) objects.
 
@@ -18,7 +18,7 @@ Used to execute [`SearchRequest`](https://github.com/Arlula/python-core-sdk/wiki
 
 Returns a `list` of [`SearchResult`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object) objects.
 
-## `order`
+## `order()`
 
 Used to execute [`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object) objects. Note: some scenes may require payment.
 
