@@ -1,6 +1,6 @@
 # Description
 
-The ArchiveAPI object allows for access to searching and ordering methods.
+The `ArchiveAPI` object allows for access to searching and ordering methods.
 
 # Methods
 
@@ -34,7 +34,7 @@ Returns an [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderR
 
 # Examples
 
-A [`SearchRequest`](https://github.com/Arlula/python-core-sdk/wiki/SearchRequest-Object) can be executed as follows. Note a [`Session`](https://github.com/Arlula/python-core-sdk/wiki/Session-Object) will need to have been created.
+A [`SearchRequest`](https://github.com/Arlula/python-core-sdk/wiki/SearchRequest-Object) can be executed as follows. Note: an [`ArlulaAPI`](https://github.com/Arlula/python-core-sdk/wiki/ArlulaAPI-Object) object and [`Session`](https://github.com/Arlula/python-core-sdk/wiki/Session-Object) ​will need to have been created.
 
 ```python
 arlula_session = arlulacore.Session("key, "secret")
