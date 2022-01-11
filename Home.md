@@ -1,1 +1,1 @@
-Welcome to the python-core-sdk wiki, use the sidebar to navigate to pages.
+Welcome to the python-core-sdk wiki, use the sidebar to navigate to pages, find reference materials and examples.
