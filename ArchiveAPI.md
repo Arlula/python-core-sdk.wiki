@@ -34,9 +34,11 @@ Returns an [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderR
 
 # Examples
 
-A search can be executed as follows. Note a session will need to have been created.
+A [`SearchRequest`](https://github.com/Arlula/python-core-sdk/wiki/SearchRequest-Object) can be executed as follows. Note a session will need to have been created.
 
 ```python
+arlula_session = arlulacore.Session("key, "secret")
+
 api = arlulacore.ArlulaAPI(arlula_session)
 
 archive = api.archiveAPI()
@@ -53,15 +55,15 @@ search_result = archive.search(
 )
 ```
 
-An order can be executed as follows, by taking an id and corresponding eula from a SearchResponse object.
+An image from above can be ordered by feeding it's id and eula and adding them to a [`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object) object.
 
 ```python
 # Order a specific image from the archive, using the id from above, and (optionally) 
 # email jane.doe@gmail.com and john.smith@gmail.com when it is complete.
 order_result = archive.order(
     arlulacore.OrderRequest(
-        id="cade11f4-8b4d-43e1-8cb1-3bce85111a01",
-        eula="Supplier's EULA",
+        id="ca...01",
+        eula="https://ww....com",
         seats=1,
     )
     .set_emails(["john.smith@gmail.com", "jane.doe@gmail.com"])
