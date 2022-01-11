@@ -1,6 +1,6 @@
 # Description
 
-This page details the `DetailedOrderResult` Object. It is returned when ordering an object or using the OrdersAPI `get` method. It is the same as the OrderResult object except it includes a list of `Resource` objects indicating resources available for download.
+This page details the `DetailedOrderResult` Object. It is returned when ordering an object or using the OrdersAPI `get` method. It is the same as the [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object/) object except it includes a list of `Resource` objects indicating resources available for download. It is a dataclass with no methods, only members.
 
 # Members
 
