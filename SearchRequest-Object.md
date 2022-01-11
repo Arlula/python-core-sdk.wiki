@@ -21,7 +21,7 @@ This page details the `SearchRequest` class. Instances of this class can be used
 
 # Methods
 
-## `set_point_of_interest`
+## `set_point_of_interest()`
 
 A method to set the latitude and longitude of the search (point of interest or POI) to desired values.
 
