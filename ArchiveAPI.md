@@ -55,7 +55,7 @@ search_result = archive.search(
 )
 ```
 
-An image from above can be ordered by feeding it's id and eula and adding them to a [`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object) object.
+An image from above can be ordered by adding it's id and eula to a [`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object) object.
 
 ```python
 # Order a specific image from the archive, using the id from above, and (optionally) 
