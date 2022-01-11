@@ -1,6 +1,6 @@
 # Description
 
-This page details the `DetailedOrderResult` Object. It is returned when ordering an object or using the OrdersAPI `get` method. It is the same as the [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object/) object except it includes a list of `Resource` objects indicating resources available for download. It is a dataclass with no methods, only members.
+This page details the `DetailedOrderResult` Object. It is returned when ordering an object or using the OrdersAPI `get` method. It is the same as the [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object/) object except it includes a list of [`Resource`](https://github.com/Arlula/python-core-sdk/wiki/DetailedOrderResult-Object/#resource) objects indicating resources available for download. It is a dataclass with no methods, only members.
 
 # Members
 
@@ -16,7 +16,7 @@ This page details the `DetailedOrderResult` Object. It is returned when ordering
 | `total` | `str` | Total price of the order in US cents |
 | `type` | `int` |  Order type designation |
 | `expiration` | `str` | Timestamp for order expiration |
-| `resources` | `Resource` | Resources available for download |
+| `resources` | [`Resource`](https://github.com/Arlula/python-core-sdk/wiki/DetailedOrderResult-Object/#resource) | Resources available for download |
 
 # Internal Classes
 
