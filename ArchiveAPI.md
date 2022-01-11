@@ -30,7 +30,7 @@ Used to order specific scenes. Note: some scenes may require payment.
 
 ### Return Value
 
-Returns a [OrderResult](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object)
+Returns an [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object)
 
 # Examples
 
