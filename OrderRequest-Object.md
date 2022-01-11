@@ -71,3 +71,23 @@ Sets the list of emails to be notified when the order is complete.
 Returns the `self` reference.
 
 # Examples
+
+An `OrderRequest` Object can be instantiated in two ways, firstly through use of it's constructor
+
+```python
+
+order_request = OrderRequest("2a...5f", "https://....com", 1, ["https://example.com/notify"], ["example@gmail.com"])
+
+```
+
+Or through operator chaining
+
+```python
+
+order_request = OrderRequest("2a...5f", "https://....com", 1) 
+    .add_webhook(["https://example.com/notify"])
+    .add_email("example@gmail.com")
+
+
+
+```
