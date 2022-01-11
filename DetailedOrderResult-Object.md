@@ -22,6 +22,8 @@ This page details the `OrderResult` Object. It is returned when ordering an obje
 
 ## `Resource`
 
+See the [Arlula API documentation](https://www.arlula.com/documentation/#ref-resource) for more details on resource types.
+
 ### Members
 
 | Name | Type | Description |
@@ -32,7 +34,7 @@ This page details the `OrderResult` Object. It is returned when ordering an obje
 | `order` | `str` | Id of the order to which this resource belongs |
 | `name` | `str` | name of the resource (often a filename) |
 | `type` | `str` |  Legacy type of resource|
-| `format` | `str` |  MIME type of the file, such as image/png, or application/js
-on|`roles` | `List[str]` | |
-| `size` | `int` | |
-| `checksum` | `str` | |
+| `format` | `str` |  MIME type of the file, such as image/png, or application/json |
+| `roles` | `List[str]` | list of roles this file fills in hierarchial order from general to specific |
+| `size` | `int` | File size in bytes |
+| `checksum` | `str` | Checksum for the file to facilitate integrity checking |
