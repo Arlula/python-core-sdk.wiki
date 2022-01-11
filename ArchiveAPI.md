@@ -16,7 +16,7 @@ Used to execute SearchRequest objects.
 
 ### Return Value
 
-Returns a `list` of [`SearchResponse`](https://github.com/Arlula/python-core-sdk/wiki/SearchResponse-Object) objects.
+Returns a `list` of [`SearchResult`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object) objects.
 
 ## `order`
 
@@ -30,7 +30,7 @@ Used to order specific scenes. Note: some scenes may require payment.
 
 ### Return Value
 
-Returns a [OrderResponse](https://github.com/Arlula/python-core-sdk/wiki/OrderResponse-Object)
+Returns a [OrderResult](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object)
 
 # Examples
 
