@@ -76,7 +76,7 @@ An `OrderRequest` Object can be instantiated in two ways, firstly through use of
 
 ```python
 
-order_request = OrderRequest("2a...5f", "https://....com", 1, ["https://example.com/notify"], ["example@gmail.com"])
+order_request = arlulacore.OrderRequest("2a...5f", "https://....com", 1, ["https://example.com/notify"], ["example@gmail.com"])
 
 ```
 
@@ -84,10 +84,7 @@ Or through operator chaining
 
 ```python
 
-order_request = OrderRequest("2a...5f", "https://....com", 1) 
+order_request = arlulacore.OrderRequest("2a...5f", "https://....com", 1) 
     .add_webhook(["https://example.com/notify"])
     .add_email("example@gmail.com")
-
-
-
 ```
