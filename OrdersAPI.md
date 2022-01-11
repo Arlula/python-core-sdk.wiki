@@ -62,36 +62,45 @@ Returns a byte array.
 
 # Examples
 
-A search can be executed as follows. Note a session will need to have been created.
+All orders previously made can be retrieved by using the `list()` method.
 
 ```python
+arlula_session = arlulacore.Session("key, "secret")
+
 api = arlulacore.ArlulaAPI(arlula_session)
 
-archive = api.archiveAPI()
+orders = api.orders()
 
-# Search for imagery around sydney between 2020-Jan-1 and 2020-Feb-1
-# With at most 10m resolution
-search_result = archive.search(
-    arlulacore.SearchRequest(
-        start=date(2020, 1, 1), 
-        res=10,
-    )
-    .set_point_of_interest(-33.8688, 151.2093)
-    .set_end(date(2020, 2, 1))
+# List the details and status of all orders made
+order_list = orders.list_orders()
+```
+
+A specific order can then be retrieved by passing its ID into the `get()` method.
+
+```python
+# Get the status and details of an order
+order = orders.get(
+    id="ca...01",
 )
 ```
 
-An order can be executed as follows, by taking an id and corresponding eula from a SearchResponse object.
+One of the resources can then be downloaded to a file by using the `get_resource_as_file()` method
 
 ```python
-# Order a specific image from the archive, using the id from above, and (optionally) 
-# email jane.doe@gmail.com and john.smith@gmail.com when it is complete.
-order_result = archive.order(
-    arlulacore.OrderRequest(
-        id="cade11f4-8b4d-43e1-8cb1-3bce85111a01",
-        eula="Supplier's EULA",
-        seats=1,
-    )
-    .set_emails(["john.smith@gmail.com", "jane.doe@gmail.com"])
+# Get a specific resource, for example thumbnails, tiffs, json metadata.
+# Streams to a file and returns the file handle.
+with orders.get_resource_as_file(id="b7...c4",filepath="downloads/thumbnail.jpg") as f:
+    f.read(...)
+```
+
+Or it can be downloaded as a memory buffer through the `get_resource_as_memory()` method.
+
+```python
+# Get a specific resource, for example thumbnails, tiffs, json metadata.
+# Returns the memory buffer of the requested resource.
+# Not recommended for large files.
+b = orders.get_resource_as_memory(
+    id="b7adb198-3e6e-4217-9e67-fb26eb355cc4",
 )
+
 ```
