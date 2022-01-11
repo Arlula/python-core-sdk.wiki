@@ -6,19 +6,19 @@ This page details the `SearchResult` object and other internal objects. It is a 
 
 | Name | Type | Description |
 |----------|-------------|------|
-| `supplier` | `str` | The supplier that captured this scene |
-| `eula` | `str` | The eula that you will agree to by ordering this scene |
-| `id` | `str` | The id used to order this scene |
-| `scene_id` | `str` | The supplier's id for this scene |
-| `platform` | `str` | The platform that captured this scene |
-| `date` | `datetime` | The date and time of capture |
-| `center` | `CenterPoint` | The center of this scene |
-| `bounding` | `List[List[float]]` | A 2D array of floats indicating corner points of the bounding box of this scene |
-| `area` | `float` | The total area of the scene |
-| `overlap` | `Overlap` | An object indicating information about the overlap of this scene and your search` |
-| `price` | `Price` | An object indicating the price of this scene, including price per seat |
-| `fulfillment_time` | `float` | An approximate time, in hours, it will take to fulfill this order | 
-| `resolution` | `float` | The resolution, in meters, of this scene |
+| `supplier` | `str` | Identifies the supplier of the imagery, used in ordering the imagery |
+| `eula` | `str` | The eula that will be agreed to if ordering this image |
+| `id` | `str` | Ordering ID for this scene and Area Of Interest, used to order the imagery |
+| `scene_id` | `str` | ID for the suppliers image capture, can be used to identify the same source imagery between searches |
+| `platform` | `str` | The platform which captured the imagery, generally identifies the constellation, or specific satellite that captured the imagery. |
+| `date` | `datetime` | The datetime the imagery was captured |
+| `center` | [`CenterPoint`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#centerpoint-object) | Center coordinates of the imagery |
+| `bounding` | `List[List[float]]` | A 2D array of floats indicating corner points of the bounding box of this scene in [long, lat] |
+| `area` | `float` | The area the scene covers in square kilometers |
+| `overlap` | [`Overlap`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#overlap-object) | An object indicating information about the overlap of this scene and your search` |
+| `price` | [`Price`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#price-object) | An object indicating the price of this scene, including price per seat |
+| `fulfillment_time` | `float` | An approximate time, in hours, it will take to fulfill this order. 0 is instant. | 
+| `resolution` | `float` | The resolution, in meters per pixel, of this scene |
 | `thumbnail` | `str` | A URL to a thumbnail of this scene. Note, this should always be inspected before purchase |
 | `cloud` | `float` | The percentage of cloud coverage for the whole scene |
 | `off_nadir` | `float` | The off nadir angle of the platform at time of capture, in degrees |
@@ -39,7 +39,7 @@ This class has some internal objects, they are detailed below.
 
 ## `Overlap Object`
 
-For more details on seats, see [the Arlula API documentation](https://www.arlula.com/documentation/#overlap-object).
+For more details on overlap, see [the Arlula API documentation](https://www.arlula.com/documentation/#overlap-object).
 
 ### Members
 
@@ -50,6 +50,8 @@ For more details on seats, see [the Arlula API documentation](https://www.arlula
 | `polygon` | `List[List[float]] | A 2D array indicating the corner points of the scene you will receive |
 
 ## `Percent Object`
+
+For more details on the percent object, see [the Arlula API documentation](https://www.arlula.com/documentation/#percent-object).
 
 ### Members
 
@@ -80,6 +82,6 @@ For more details on seats, see [the Arlula API documentation](https://www.arlula
 |----------|-------------|------|
 | `min` | `int` | Minimum number of seats to which this price range applies |
 | `max` | `int` | Maximum number of seats to which this price range applies (0 represents no maximum) |
-| `additional` | `int` | Tte additional price to be paid in this range
+| `additional` | `int` | The additional price to be paid in this range
 
 
