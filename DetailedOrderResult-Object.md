@@ -10,7 +10,7 @@ This page details the `DetailedOrderResult` Object. It is returned when ordering
 | `created_at` | `datetime` | Datetime the order was created at |
 | `updated_at` | `datetime` | Datetime of the last update to the order |
 | `supplier` | `str` | Supplier providing the imagery |
-| `imagery_id` | `str` |  ID used to order the imagery| 
+| `ordering_id` | `str` |  ID used to order the imagery | 
 | `scene_id` | `str` |  Suppliers scene ID to identify the order |
 | `status` | `str` | Current status of the order |
 | `total` | `str` | Total price of the order in US cents |
