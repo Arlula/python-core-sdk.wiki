@@ -12,7 +12,7 @@ This page details the `SearchResult` object and other internal objects.
 | `platform` | `str` | The platform which captured the imagery, generally identifies the constellation, or specific satellite that captured the imagery. |
 | `date` | `datetime` | The datetime the imagery was captured |
 | `center` | [`CenterPoint`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#centerpoint-object) | Center coordinates of the imagery |
-| `bounding` | `List[List[float]]` | A 2D array of floats indicating corner points of the bounding box of this scene in [long, lat] |
+| `bounding` | `List[List[List[float]]]` | A 3D array of floats. Bounding[0] is the bounds while any other top level values are holes in that polygon. Points are denoted in [long, lat] |
 | `area` | `float` | The area the scene covers in square kilometers |
 | `overlap` | [`Overlap`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#overlap-object) | An object indicating information about the overlap of this scene and your search` |
 | `fulfillment_time` | `float` | An approximate time, in hours, it will take to fulfill this order. 0 is instant. | 
@@ -65,7 +65,7 @@ For more details on overlap, see [the Arlula API documentation](https://www.arlu
 |----------|-------------|------|
 | `area` | `float` | The area of the overlap |
 | `percent` | `Percent` | An object indicating the overlap percentages |
-| `polygon` | `List[List[float]] | A 2D array indicating the corner points of the scene you will receive |
+| `polygon` | `List[List[List[float]]]` | A 3D array indicating the corner points of the scene you will receive |
 
 ## `Percent Object`
 
