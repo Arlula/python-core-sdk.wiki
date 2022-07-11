@@ -17,9 +17,9 @@ This page details the `SearchResult` object and other internal objects.
 | `overlap` | [`Overlap`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#overlap-object) | An object indicating information about the overlap of this scene and your search` |
 | `fulfillment_time` | `float` | An approximate time, in hours, it will take to fulfill this order. 0 is instant. | 
 | `gsd` | `float` | The resolution, in meters per pixel, of this scene |
-| `license` | `List[[`License`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#license-object)]` | A list of licenses, one of which must be agreed to |
-| `bands` | `List[[`Band`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#band-object)]` | A list of bands available |
-| `bundles` | `List[[`Bundle`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#bundle-object)]` | A list of bundles available (each comprising of bands) |
+| `license` | `List`[[`License`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#license-object)] | A list of licenses, one of which must be agreed to |
+| `bands` | `List`[[`Band`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#band-object)] | A list of bands available |
+| `bundles` | `List`[[`Bundle`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object/#bundle-object)] | A list of bundles available (each comprising of bands) |
 | `thumbnail` | `str` | A URL to a thumbnail of this scene. Note, this should always be inspected before purchase |
 | `cloud` | `float` | The percentage of cloud coverage for the whole scene |
 | `off_nadir` | `float` | The off nadir angle of the platform at time of capture, in degrees |
