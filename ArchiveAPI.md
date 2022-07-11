@@ -48,14 +48,14 @@ archive = api.archiveAPI()
 search_result = archive.search(
     arlulacore.SearchRequest(
         start=date(2020, 1, 1), 
-        res=10,
+        gsd=10,
     )
     .set_point_of_interest(-33.8688, 151.2093)
     .set_end(date(2020, 2, 1))
 )
 ```
 
-An image from above can be ordered by adding it's id and eula to a [`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object) object.
+A result from above can be ordered by adding on of it's licenses (whichever is applicable to your use case), one of its bundles, and `orderingID`to a [`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object) object.
 
 ```python
 # Order a specific image from the archive, using the id from above, and (optionally) 
@@ -64,7 +64,7 @@ order_result = archive.order(
     arlulacore.OrderRequest(
         id="ca...01",
         eula="https://ww....com",
-        seats=1,
+        bundleKey="d...t",
     )
     .set_emails(["john.smith@gmail.com", "jane.doe@gmail.com"])
 )
