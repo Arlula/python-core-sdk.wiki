@@ -144,7 +144,7 @@ A `SearchRequest` object can be instantiated in numerous ways, firstly by basic 
 
 ```python
 
-# Create a search request for imagery around Sydney with 10m resolution, between the 1st of January and 1st of Feburary 2020.
+# Create a search request for imagery around Sydney with 10m gsd, between the 1st of January and 1st of Feburary 2020.
 r = arlulacore.SearchRequest(date(2020, 1, 1), 10, end=date(2020, 2, 1), lat=33.8688, long=151.2093)
 
 ```
@@ -153,7 +153,7 @@ Or a `SearchRequest` object can be instantiated using operator chaining.
 
 ```python
 
-# Create a search request for imagery around Sydney, Australia with 50m resolution and less than 10% cloud coverage within 
+# Create a search request for imagery around Sydney, Australia with 50m gsdand less than 10% cloud coverage within 
 # four weeeks after the 1st of January 2020
 r = arlulacore.SearchRequest(date(2020, 1, 1), 50)
     .set_point_of_interest(33.8688, 151.2093)
