@@ -40,9 +40,7 @@ Used to calculate the price of a license-bundle pairing. Wrapper for util.calcul
 
 #### Return Value
 
-Returns the width of this band in nanometres (useful for FWHM)
-
-## `License Object`
+A `int` indicating the price in US Dollars
 
 # Internal Objects
 
