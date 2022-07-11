@@ -16,7 +16,7 @@ Used to execute [`SearchRequest`](https://github.com/Arlula/python-core-sdk/wiki
 
 ### Return Value
 
-Returns a `list` of [`SearchResult`](https://github.com/Arlula/python-core-sdk/wiki/SearchResult-Object) objects.
+Returns a [`SearchResponse`](https://github.com/Arlula/python-core-sdk/wiki/SearchResponse-Object) objects.
 
 ## `order()`
 
