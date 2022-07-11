@@ -7,7 +7,7 @@ This page details the `SearchRequest` class. Instances of this class can be used
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
 | `start` | `date` | required | The inclusive start date to search for imagery |
-| `res` | `number` | required | The maximum resolution to return imagery for, in metres |
+| `gsd` | `number` | required | The maximum ground sample distance to return imagery for, in metres |
 | `end` | `date` | 1 week either side of `start` | The inclusive end date to search for imagery |
 | `lat` | `number` | N/A | The latitude of a point of interest search |
 | `long` | `number` | N/A | The longitude of a point of interest search  |
@@ -65,13 +65,13 @@ Returns the `self` reference.
 
 Returns the `self` reference.
 
-## `set_maximum_resolution()`
+## `set_maximum_gsd()`
 
 ### Arguments
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `res` | `number` | required | The maximum resolution to search |
+| `gsd` | `number` | required | The maximum ground sample distance to search |
 
 ### Return value 
 
