@@ -7,8 +7,8 @@ This page details the `OrderRequest` class. Instances of this class can be used 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
 | `id` | `str` | required | The id of the imagery to order. This can be taken from a SearchResponse Object |
-| `eula` | `str` | required | A link to the eula of the imagery. By adding this to the order you are accepting to it's terms |
-| `seats` | `int` | required | The number of seats to order |
+| `eula` | `str` | required | The Href of one of the licenses available. By adding this to the order you are accepting to it's terms |
+| `bundleKey` | `str` | required | The bundle you would like to order |
 | `webhooks` | `List[str]` | `[]` | Any webhooks to be notified when the imagery is available for download |
 | `emails` | `List[str]` | `[]` | Any emails to be notified when the imagery is available for download |
 
@@ -76,7 +76,7 @@ An `OrderRequest` Object can be instantiated in two ways, firstly through use of
 
 ```python
 
-order_request = arlulacore.OrderRequest("2a...5f", "https://....com", 1, ["https://example.com/notify"], ["example@gmail.com"])
+order_request = arlulacore.OrderRequest("2a...5f", "https://....com", "d...t", ["https://example.com/notify"], ["example@gmail.com"])
 
 ```
 
@@ -84,7 +84,7 @@ Or through operator chaining
 
 ```python
 
-order_request = arlulacore.OrderRequest("2a...5f", "https://....com", 1) 
+order_request = arlulacore.OrderRequest("2a...5f", "https://....com", "d...t") 
     .add_webhook(["https://example.com/notify"])
     .add_email("example@gmail.com")
 ```
