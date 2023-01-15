@@ -15,9 +15,15 @@ This page details the `SearchRequest` class. Instances of this class can be used
 | `south` | `number` | N/A | The southmost latitude of an area of interest search |
 | `east` | `number` | N/A | The eastmost longitude of an area of interest search |
 | `west` | `number` | N/A | The westmost longitude of an area of interest search |
+| `polygon` | `List[List[List[number]]] \| str` | N/A | A polygon describing the area of interest. Should be convex and not self-intersecting. Accepts a 3D array of [long, lat] points or a WKT polygon.|
 | `supplier` | `str` | All suppliers | The supplier to search |
 | `off_nadir` | `number` | All off nadir angles | The maximum off nadir, in degrees, to search |
 | `cloud` | `number` | All cloud coverage percentages | The maximum cloud coverage percentage to search |
+
+One of the following must be provided to specify the area/point of interest:
+- `lat` and `long`,
+- `north`, `south`, `east`, and `west`,
+- or `polygon`.
 
 # Methods
 
@@ -44,10 +50,22 @@ A method to set the north, south, east and west bounding box of the search (area
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `north` | `number` | N/A | The northmost latitude of an area of interest search |
-| `south` | `number` | N/A | The southmost latitude of an area of interest search |
-| `east` | `number` | N/A | The eastmost longitude of an area of interest search |
-| `west` | `number` | N/A | The westmost longitude of an area of interest search |
+| `north` | `number` | required | The northmost latitude of an area of interest search |
+| `south` | `number` | required | The southmost latitude of an area of interest search |
+| `east` | `number` | required | The eastmost longitude of an area of interest search |
+| `west` | `number` | required | The westmost longitude of an area of interest search |
+
+### Return value 
+
+Returns the `self` reference.
+
+## `set_polygon()`
+
+### Arguments
+
+| Name | Type | Default Behaviour | Description |
+|----------|-------------|------|------|
+| `polygon` | `List[List[List[number]]] \| str` | required | A polygon describing the area of interest. Should be convex and not self-intersecting. Accepts a 3D array of [long, lat] points or a WKT polygon. |
 
 ### Return value 
 
