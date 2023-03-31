@@ -15,7 +15,7 @@ This page details the `SearchRequest` class. Instances of this class can be used
 | `south` | `number` | N/A | The southmost latitude of an area of interest search |
 | `east` | `number` | N/A | The eastmost longitude of an area of interest search |
 | `west` | `number` | N/A | The westmost longitude of an area of interest search |
-| `polygon` | `List[List[List[number]]] \| str` | N/A | A polygon describing the area of interest. Should be convex and not self-intersecting. Accepts a 3D array of [long, lat] points or a WKT polygon.|
+| `polygon` | `List[List[List[number]]] \| str` | N/A | A polygon describing the area of interest. It should not be self-intersecting. Accepts a 3D array of [long, lat] points or a WKT polygon.|
 | `supplier` | `str` | All suppliers | The supplier to search |
 | `off_nadir` | `number` | All off nadir angles | The maximum off nadir, in degrees, to search |
 | `cloud` | `number` | All cloud coverage percentages | The maximum cloud coverage percentage to search |
