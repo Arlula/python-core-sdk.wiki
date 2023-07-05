@@ -32,6 +32,20 @@ Used to execute [`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/
 
 Returns an [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object)
 
+## `batch_order()`
+
+Used to execute [`BatchOrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/BatchOrderRequest-Object) objects. Note: some scenes may require payment.
+
+### Arguments
+
+| Name | Type | Default Behaviour | Description |
+|----------|-------------|------|------|
+| `request` | [`BatchOrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/BatchOrderRequest-Object) | required | The orders to execute |
+
+### Return Value
+
+Returns an list of [`OrderResult`](https://github.com/Arlula/python-core-sdk/wiki/OrderResult-Object)
+
 # Examples
 
 A [`SearchRequest`](https://github.com/Arlula/python-core-sdk/wiki/SearchRequest-Object) can be executed as follows. Note: an [`ArlulaAPI`](https://github.com/Arlula/python-core-sdk/wiki/ArlulaAPI-Object) object and [`Session`](https://github.com/Arlula/python-core-sdk/wiki/Session-Object) ​will need to have been created.
