@@ -6,7 +6,7 @@ This page details the `BatchOrderRequest` class. Instances of this class can be 
 
 | Name | Type | Default Behaviour | Description |
 |----------|-------------|------|------|
-| `orders` | `List[[`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object)]` | required | The results to purchase. |
+| `orders` | `List[`[`OrderRequest`](https://github.com/Arlula/python-core-sdk/wiki/OrderRequest-Object)`]` | required | The results to purchase. |
 | `webhooks` | `List[str]` | `[]` | Any webhooks to be notified when the imagery is available for download |
 | `emails` | `List[str]` | `[]` | Any emails to be notified when the imagery is available for download |
 | `team` | `str` | `None` | The UUID of the team to assign this order to. |
