@@ -72,7 +72,7 @@ api = arlulacore.ArlulaAPI(arlula_session)
 orders = api.ordersAPI()
 
 # List the details and status of all orders made
-order_list = orders.list_orders()
+order_list = orders.list()
 ```
 
 A specific order can then be retrieved by passing its ID into the `get()` method.
